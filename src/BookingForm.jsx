@@ -28,7 +28,6 @@ export default function BookingForm({initialRoomId}) {
       <label>Từ <input type="time" {...field('startTime')} /></label>
       <label>Đến <input type="time" {...field('endTime')} /></label>
       <button>Đặt phòng</button>
-        <button>Đặt phòng</button>
       <p>{message}</p>
     </form>
   );
